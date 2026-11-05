@@ -1,0 +1,13 @@
+# AntiCreeperLite 設定ファイル
+
+# クリーパー爆発によるブロック破壊を無効にするか
+disable_block_damage: true
+
+# クリーパー爆発によるプレイヤーへのダメージを無効にするか
+disable_player_damage: true
+
+# クリーパー爆発による Mob へのダメージを無効にするか
+disable_mob_damage: true
+
+# クリーパー爆発によるエンティティ（トロッコ・ボート・防具立て・額縁等）へのダメージを無効にするか
+disable_entity_damage: true
